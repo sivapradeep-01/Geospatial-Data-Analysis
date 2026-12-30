@@ -1,0 +1,16 @@
+GEOSPATIAL DATA ANALYSIS
+
+BUSINESS INSIGHTS
+- State-wise sales analysis helps identify high-performing markets.
+- Customer count represents the existing market presence.
+- Sales per customer is used as a demand indicator.
+- High demand and low presence states are potential expansion areas.
+- Low demand and low presence states should be investigated before expansion.
+
+DATA LIMITATIONS
+- The dataset contains sample sales records, not actual company transactions.
+- The dataset covers only 30 selected Indian cities.
+- Customer demand is estimated using sales per customer.
+- The analysis does not include competitor information.
+- Population and market growth data are not included.
+- The dataset covers only the year 2025.

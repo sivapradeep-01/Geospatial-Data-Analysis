@@ -1,0 +1,32 @@
+
+GEOSPATIAL DATA ANALYSIS PROJECT
+================================
+
+Total Sales: 4398429.00
+
+Total Profit: 770160.94
+
+Total Orders: 500
+
+Total Customers: 217
+
+Total States: 15
+
+Total Cities: 30
+
+Top Sales State:
+Kerala
+
+Project Objective:
+To analyze geographical sales distribution
+and identify potential business expansion areas.
+
+Tools Used:
+Python, Pandas, NumPy, Matplotlib, Plotly.
+
+Conclusion:
+Geospatial analysis helps identify sales patterns
+and potential expansion opportunities across India.
+
+Note:
+The analysis uses synthetic sample data.

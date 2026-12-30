@@ -1,0 +1,31 @@
+city,state,latitude,longitude,Total_Sales,Total_Orders,Total_Customers
+Ahmedabad,Gujarat,23.0225,72.5714,68572.0,8,8
+Bengaluru,Karnataka,12.9716,77.5946,138831.0,19,18
+Bhopal,Madhya Pradesh,23.2599,77.4126,149834.0,20,20
+Bhubaneswar,Odisha,20.2961,85.8245,77172.0,7,7
+Chandigarh,Chandigarh,30.7333,76.7794,103015.0,18,18
+Chennai,Tamil Nadu,13.0827,80.2707,95241.0,15,15
+Coimbatore,Tamil Nadu,11.0168,76.9558,78162.0,11,11
+Delhi,Delhi,28.6139,77.209,148541.0,16,16
+Guwahati,Assam,26.1445,91.7362,157414.0,22,22
+Hyderabad,Telangana,17.385,78.4867,111141.0,15,15
+Indore,Madhya Pradesh,22.7196,75.8577,170220.0,20,18
+Jaipur,Rajasthan,26.9124,75.7873,146924.0,20,19
+Jodhpur,Rajasthan,26.2389,73.0243,46561.0,8,7
+Kochi,Kerala,9.9312,76.2673,257408.0,25,20
+Kolkata,West Bengal,22.5726,88.3639,171996.0,23,22
+Kozhikode,Kerala,11.2588,75.7804,186028.0,18,17
+Lucknow,Uttar Pradesh,26.8467,80.9462,121231.0,18,16
+Madurai,Tamil Nadu,9.9252,78.1198,239616.0,21,21
+Mangaluru,Karnataka,12.9141,74.856,115156.0,11,11
+Mumbai,Maharashtra,19.076,72.8777,66256.0,13,13
+Mysuru,Karnataka,12.2958,76.6394,203614.0,20,19
+Nagpur,Maharashtra,21.1458,79.0882,144529.0,17,16
+Patna,Bihar,25.5941,85.1376,280019.0,19,18
+Pune,Maharashtra,18.5204,73.8567,45162.0,12,11
+Siliguri,West Bengal,26.7271,88.3953,273012.0,19,19
+Surat,Gujarat,21.1702,72.8311,205322.0,21,21
+Thiruvananthapuram,Kerala,8.5241,76.9366,74256.0,12,11
+Tiruchirappalli,Tamil Nadu,10.7905,78.7047,98443.0,18,16
+Varanasi,Uttar Pradesh,25.3176,82.9739,248016.0,20,19
+Warangal,Telangana,17.9689,79.5941,176737.0,14,14

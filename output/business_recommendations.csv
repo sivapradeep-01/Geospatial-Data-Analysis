@@ -1,0 +1,5 @@
+state,Total_Sales,Total_Profit,Total_Orders,Total_Customers,Sales_Per_Customer,Opportunity,Recommendation
+Bihar,280019.0,49891.060000000005,19,18,15556.611111111111,High Demand - Low Presence,Recommended for Expansion
+Odisha,77172.0,16257.880000000001,7,7,11024.57142857143,High Demand - Low Presence,Recommended for Expansion
+Chandigarh,103015.0,14700.699999999999,18,18,5723.055555555556,Other,Avoid for Now
+Delhi,148541.0,31187.49,16,16,9283.8125,Other,Avoid for Now
