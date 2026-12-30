@@ -1,0 +1,30 @@
+GEOSPATIAL DATA ANALYSIS – FINAL PROJECT SUMMARY
+
+Project Name:
+Geospatial Data Analysis – India Sales
+
+Objective:
+To analyze geographical sales distribution across selected Indian cities and identify preliminary business expansion opportunities.
+
+Tools Used:
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Plotly
+- Jupyter Notebook
+
+Work Completed:
+1. Loaded sales and city-coordinate datasets.
+2. Cleaned missing and duplicate records.
+3. Performed state-wise sales and profit analysis.
+4. Created geographical sales visualizations.
+5. Compared customer presence with sales per customer.
+6. Prepared preliminary expansion recommendations.
+7. Created project documentation and uploaded the project to GitHub.
+
+Important Limitation:
+The datasets are synthetic sample data created for educational purposes. Recommendations are not verified real-world market findings.
+
+Conclusion:
+This project demonstrates the use of Python-based data analysis and geospatial visualization to explore sales distribution and support preliminary business decisions.
